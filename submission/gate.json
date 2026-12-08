@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.10,
+ "min_same_top_pct": 85,
+ "max_vi_drop_pts": 5,
+ "why": "Qwen3-0.6B là model nhỏ nên chấp nhận sai lệch phân phối KLD ≤ 0.10 và trùng top-1 ≥ 85%, đồng thời không tụt quá 5 điểm % (≤ 1–2 câu) trên 30 tác vụ vận hành tiếng Việt."
 }
